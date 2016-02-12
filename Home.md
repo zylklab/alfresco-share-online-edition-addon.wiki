@@ -18,7 +18,7 @@ To install the addon you just need to copy the jar file in the $TOMCAT_HOME/shar
 
 ## Registering the dav protocol in Linux
 
-Other possibilities are related to register the url scheme at system level. For example, in Linux (from Ubuntu 14.04):
+Other possibilities are related to register the url scheme at system level. For example, in Linux (Ubuntu 14.04):
 
 Create file /usr/share/applications/libreoffice-alf.desktop
 
@@ -43,6 +43,10 @@ In /usr/share/applications/mimeinfo.cache add the following lines,
 And finally,
 
     $ sudo update-desktop-database
+
+For this, you need admin credentials. Here I explain how to do it, for a local user:
+
+http://www.zylk.net/es/web/guest/web-2-0/blog/-/blogs/online-edition-with-libreoffice-in-alfresco-5
 
 ## Registering the dav protocol in Windows
 
