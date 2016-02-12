@@ -6,8 +6,7 @@ Alfresco Share addon for online edition by Zylk provides webdav links for online
 
 * Alfresco 4.x and 5.x (tested with 4.2.x CE, 4.1.x EE, 4.2.x EE, 5.0.x CE, 5.0.x EE).
 * Any modern browser (most tested in last versions of Firefox and Chrome - also IE).
-* Libreoffice 4.0.4 
-* Libreoffice 4.2.8.2
+* Libreoffice 4.0.4 - 4.2.8.2
 
 ## Installation of the addon in Alfresco
 
@@ -15,7 +14,7 @@ To install the addon you just need to copy the jar file in the $TOMCAT_HOME/shar
 
 ## Registering the dav protocol in Linux
 
-Other possibilities are related to register the url scheme at system level. For example, in Linux (from Ubuntu 11.10):
+Other possibilities are related to register the url scheme at system level. For example, in Linux (from Ubuntu 14.04):
 
 Create file /usr/share/applications/libreoffice-alf.desktop
 
@@ -66,6 +65,8 @@ Windows Registry Editor Version 5.00
     [HKEY_CLASSES_ROOT\dav\shell\open] 
     [HKEY_CLASSES_ROOT\dav\shell\open\command] 
     @="\"C:\Program Files\OpenOffice.org 3\program\soffice.exe\" \"%1\""
+
+You can find a reg file in Releases page.
 
 ## Known issues of Webdav protocol in Windows XX
 
