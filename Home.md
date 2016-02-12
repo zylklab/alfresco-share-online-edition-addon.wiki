@@ -8,6 +8,10 @@ Alfresco Share addon for online edition by Zylk provides webdav links for online
 * Any modern browser (most tested in last versions of Firefox and Chrome - also IE).
 * Libreoffice 4.0.4 - 4.2.8.2
 
+## Video demo 
+
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=dd9mT5WbCyk' target='_blank'><img src='http://img.youtube.com/vi/dd9mT5WbCyk/0.jpg' width='425' height=344 /></a>
+
 ## Installation of the addon in Alfresco
 
 To install the addon you just need to copy the jar file in the $TOMCAT_HOME/shared/lib directory, and restart alfresco service.
