@@ -82,6 +82,10 @@ MS Office 20XX setup (in Windows registry)
 
 * http://support.microsoft.com/kb/870853
 
-## Blog posts:
+## Links:
 
 * http://www.zylk.net/es/web/guest/web-2-0/blog/-/blogs/online-edition-with-libreoffice-in-alfresco-5
+
+## Downloads:
+
+* https://github.com/CesarCapillas/alfresco-share-online-edition-addon/releases
