@@ -35,7 +35,9 @@ Create file /usr/share/applications/libreoffice-alf.desktop
     Categories=Office;
     MimeType=x-scheme-handler/davs;x-scheme-handler/dav
 
-Note: For Libreoffice 5.1 -->  MimeType=x-scheme-handler/vnd.sun.star.webdavs;x-scheme-handler/vnd.sun.star.webdav
+Note: For Libreoffice 5.1 (last line should be):
+
+    MimeType=x-scheme-handler/vnd.sun.star.webdavs;x-scheme-handler/vnd.sun.star.webdav
 
 In /usr/share/applications/mimeinfo.cache add the following lines,
 
@@ -101,4 +103,5 @@ MS Office 20XX setup (in Windows registry)
 
 ## Downloads:
 
+Note: For Libreoffice 5.1, use 0.3 release, while for Libreoffice 4.x, use th 0.2 one.
 * https://github.com/CesarCapillas/alfresco-share-online-edition-addon/releases
