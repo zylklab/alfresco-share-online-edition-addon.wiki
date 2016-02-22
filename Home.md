@@ -6,7 +6,7 @@ Alfresco Share addon for online edition by Zylk provides webdav links for online
 
 * Alfresco 4.x and 5.x (tested with 4.2.x CE, 4.1.x EE, 4.2.x EE, 5.0.x CE, 5.0.x EE).
 * Any modern browser (most tested in last versions of Firefox and Chrome - also IE).
-* Libreoffice 4.0.4 - 4.2.8.2
+* Libreoffice 4.0.4 - 4.2.8.2 - 5.1
 
 ## Video demo 
 
@@ -34,6 +34,8 @@ Create file /usr/share/applications/libreoffice-alf.desktop
     Type=Application 
     Categories=Office;
     MimeType=x-scheme-handler/davs;x-scheme-handler/dav
+
+Note: For Libreoffice 5.1 -->  MimeType=x-scheme-handler/vnd.sun.star.webdavs;x-scheme-handler/vnd.sun.star.webdav
 
 In /usr/share/applications/mimeinfo.cache add the following lines,
 
@@ -75,6 +77,8 @@ Windows Registry Editor Version 5.00
     @="\"C:\Program Files\OpenOffice.org 3\program\soffice.exe\" \"%1\""
 
 You can find a reg file in Releases page.
+
+Note: For Libreoffice 5.1, you should change dav(s) by vnd.sun.star.webdav(s)
 
 ## Known issues of Webdav protocol in Windows XX
 
