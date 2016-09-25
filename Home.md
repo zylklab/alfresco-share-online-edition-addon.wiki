@@ -33,17 +33,15 @@ Create file /usr/share/applications/libreoffice-alf.desktop
     Terminal=false 
     Type=Application 
     Categories=Office;
-    MimeType=x-scheme-handler/davs;x-scheme-handler/dav
-
-Note: For Libreoffice 5.1 (last line should be):
-
-    MimeType=x-scheme-handler/vnd.sun.star.webdavs;x-scheme-handler/vnd.sun.star.webdav
+    MimeType=x-scheme-handler/davs;x-scheme-handler/dav;x-scheme-handler/vnd.sun.star.webdavs;x-scheme-handler/vnd.sun.star.webdav
 
 In /usr/share/applications/mimeinfo.cache add the following lines,
 
     x-scheme-handler/davs=libreoffice-alf.desktop; 
     x-scheme-handler/dav=libreoffice-alf.desktop;
-
+    x-scheme-handler/vnd.sun.star.webdavs=libreoffice-alf.desktop; 
+    x-scheme-handler/vnd.sun.star.webdav=libreoffice-alf.desktop;
+     
 And finally,
 
     $ sudo update-desktop-database
