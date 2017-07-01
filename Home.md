@@ -56,16 +56,6 @@ In Windows, create a .reg file and execute it. This allows to register dav:// an
 
 Windows Registry Editor Version 5.00
 
-    [HKEY_CLASSES_ROOT\davs] 
-    @="URL:loffice Protocol" 
-    "URL Protocol"="" 
-    [HKEY_CLASSES_ROOT\davs\DefaultIcon] 
-    @="soffice.exe,1" 
-    [HKEY_CLASSES_ROOT\davs\shell] 
-    [HKEY_CLASSES_ROOT\davs\shell\open] 
-    [HKEY_CLASSES_ROOT\davs\shell\open\command] 
-    @="\"C:\Program Files\OpenOffice.org 3\program\soffice.exe\" \"%1\""
-
     [HKEY_CLASSES_ROOT\dav] 
     @="URL:loffice Protocol" 
     "URL Protocol"=""
@@ -76,9 +66,37 @@ Windows Registry Editor Version 5.00
     [HKEY_CLASSES_ROOT\dav\shell\open\command] 
     @="\"C:\Program Files\OpenOffice.org 3\program\soffice.exe\" \"%1\""
 
-You can find a reg file in Releases page.
+    [HKEY_CLASSES_ROOT\davs] 
+    @="URL:loffice Protocol" 
+    "URL Protocol"="" 
+    [HKEY_CLASSES_ROOT\davs\DefaultIcon] 
+    @="soffice.exe,1" 
+    [HKEY_CLASSES_ROOT\davs\shell] 
+    [HKEY_CLASSES_ROOT\davs\shell\open] 
+    [HKEY_CLASSES_ROOT\davs\shell\open\command] 
+    @="\"C:\Program Files\OpenOffice.org 3\program\soffice.exe\" \"%1\""
 
-Note: For Libreoffice 5.1, you should change dav(s) by vnd.sun.star.webdav(s)
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdav] 
+    @="URL:loffice Protocol" 
+    "URL Protocol"=""
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\DefaultIcon]
+    @="soffice.exe,1" 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell] 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell\open] 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell\open\command] 
+    @="\"C:\Program Files\LibreOffice.org 5\program\soffice.exe\" \"%1\""
+
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs] 
+    @="URL:loffice Protocol" 
+    "URL Protocol"=""
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\DefaultIcon]
+    @="soffice.exe,1" 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell] 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell\open] 
+    [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell\open\command] 
+    @="\"C:\Program Files\LibreOffice.org 5\program\soffice.exe\" \"%1\""
+
+You can find a reg file in Releases page.
 
 ## Known issues of Webdav protocol in Windows XX
 
