@@ -84,7 +84,7 @@ Windows Registry Editor Version 5.00
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell] 
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell\open] 
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdav\shell\open\command] 
-    @="\"C:\Program Files\LibreOffice.org 5\program\soffice.exe\" \"%1\""
+    @="\"C:\Program Files\LibreOffice 5\program\soffice.exe\" \"%1\""
 
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs] 
     @="URL:loffice Protocol" 
@@ -94,7 +94,7 @@ Windows Registry Editor Version 5.00
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell] 
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell\open] 
     [HKEY_CLASSES_ROOT\vnd.sun.star.webdavs\shell\open\command] 
-    @="\"C:\Program Files\LibreOffice.org 5\program\soffice.exe\" \"%1\""
+    @="\"C:\Program Files\LibreOffice 5\program\soffice.exe\" \"%1\""
 
 You can find a reg file in Releases page.
 
